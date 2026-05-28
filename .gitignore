@@ -1,0 +1,67 @@
+# Gitignore for HoloLens 2 AR Treasure Hunt Unity Project
+
+# ── Unity Generated ───────────────────────────────────────────────────────────
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.booproj
+*.svd
+*.userprefs
+crashlytics-build.properties
+Assets/AssetStoreTools*
+
+# ── Visual Studio / VS Code ───────────────────────────────────────────────────
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+ExportedObj/
+
+# ── OS Files ──────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Secrets (NEVER commit) ────────────────────────────────────────────────────
+UnityProject/Assets/StreamingAssets/config.json
+local-server/data/
+
+# ── Original Web App (separate repo, cloned for reference) ───────────────────
+Augmented-Reality-Treasure-Hunt/
+
+# ── Node.js ───────────────────────────────────────────────────────────────────
+local-server/node_modules/
+local-server/.env
+
+# ── Build Artifacts ───────────────────────────────────────────────────────────
+*.appx
+*.appxbundle
+*.msix
+*.cer
+
+# ── NuGet ─────────────────────────────────────────────────────────────────────
+packages/
+
+# ── JetBrains Rider ──────────────────────────────────────────────────────────
+.idea/
+*.sln.iml
