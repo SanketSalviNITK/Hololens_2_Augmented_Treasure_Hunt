@@ -1,0 +1,48 @@
+/* 
+   Injected CSS to optimize the ARTHunt mobile-first web app for the 
+   HoloLens 2 floating holographic panel (WebView).
+*/
+
+body.hololens-mode {
+    /* Prevent text selection which can interfere with gaze/air-tap */
+    user-select: none;
+    -webkit-user-select: none;
+    
+    /* Ensure the app fills the holographic quad */
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    
+    /* Transparent background to blend with reality if supported by WebView */
+    background-color: transparent !important;
+}
+
+.hololens-mode button, 
+.hololens-mode a, 
+.hololens-mode input, 
+.hololens-mode select {
+    /* Make touch targets larger for HoloLens gaze/air-tap interaction */
+    min-height: 60px !important;
+    min-width: 60px !important;
+    font-size: 1.2rem !important;
+    padding: 15px !important;
+    cursor: pointer;
+}
+
+/* Hide elements that don't make sense in HoloLens */
+.hololens-mode .mobile-only-header,
+.hololens-mode .qr-scanner-button { 
+    /* Assuming QR scanning is done via the camera feed directly or not needed */
+    display: none !important; 
+}
+
+/* Adjust MindAR overlay if necessary */
+.hololens-mode #mindar-container {
+    width: 100%;
+    height: 100%;
+}
+
+.hololens-mode video {
+    /* Ensure video fills the panel */
+    object-fit: cover;
+}
